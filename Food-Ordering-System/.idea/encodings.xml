@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="Encoding">
+    <file url="file://$PROJECT_DIR$/Order-Application/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/OrderService/Order-Container/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/OrderService/Order-Data-Access/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/OrderService/Order-Domain/Order-Domain-Core/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/OrderService/Order-Domain/order-application-service/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/OrderService/Order-Domain/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/OrderService/Order-Domain/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/OrderService/Order-Messaging/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/OrderService/OrderApplication/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/OrderService/order-Application/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/OrderService/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/OrderService/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/src/main/resources" charset="UTF-8" />
+  </component>
+</project>
